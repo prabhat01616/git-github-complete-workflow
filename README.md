@@ -1,3 +1,4 @@
+
 # Git & GitHub Complete Practical Workflow
 
 ## About This Project
@@ -28,18 +29,37 @@ This repository documents my hands-on learning and practical implementation of G
 - Pull Request
 - Code Review and Merge
 
+### Day 4 – Git Reset, Restore & Revert
+- Understanding Git Reset
+- Unstaging changes using Git Reset
+- Understanding Git Restore
+- Restoring files to their previous state
+- Understanding Git Revert
+- Reverting commits safely
+- Practical implementation of Git commands
+
+## Project Structure
+
+```text
+git-github-complete-workflow/
+├── 01-git-basics/
+├── 02-branching-merging/
+├── 03-git-collaboration/
+└── 04-git-reset-restore-revert/
+    ├── git-reset/
+    ├── git-restore/
+    └── git-revert/
+```
+
 ## Technologies Used
 - Git
 - GitHub
 - Git Bash
 - HTML
+- JavaScript
 
 ## Project Goal
 
 To understand Git and GitHub workflows through practical exercises and build a strong foundation for DevOps engineering.
 
 **Author:** Prabhat Prasad
-=======
-# git-github-complete-workflow
-A practical Git and GitHub learning project covering basics, branching, merging and collaboration.
->>>>>>> origin/main
