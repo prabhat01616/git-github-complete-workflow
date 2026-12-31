@@ -1,0 +1,3 @@
+this is Prabhat prasad
+and this is done by me 
+Git commit amend practical by Prabhat Prasad
